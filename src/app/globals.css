@@ -66,3 +66,33 @@ html {
 @utility box-glow {
   box-shadow: 0 0 30px rgba(168, 85, 247, 0.2);
 }
+
+@keyframes musicBar1 {
+  0%, 100% { height: 30%; }
+  50% { height: 100%; }
+}
+@keyframes musicBar2 {
+  0%, 100% { height: 70%; }
+  50% { height: 40%; }
+}
+@keyframes musicBar3 {
+  0%, 100% { height: 40%; }
+  50% { height: 90%; }
+}
+@keyframes musicBar4 {
+  0%, 100% { height: 90%; }
+  50% { height: 30%; }
+}
+
+@utility animate-music-bar-1 {
+  animation: musicBar1 1s ease-in-out infinite;
+}
+@utility animate-music-bar-2 {
+  animation: musicBar2 1.2s ease-in-out infinite;
+}
+@utility animate-music-bar-3 {
+  animation: musicBar3 0.8s ease-in-out infinite;
+}
+@utility animate-music-bar-4 {
+  animation: musicBar4 1.1s ease-in-out infinite;
+}

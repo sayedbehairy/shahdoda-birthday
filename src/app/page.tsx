@@ -19,9 +19,9 @@ export default function Home() {
     <main className="relative bg-background text-foreground selection:bg-purple-500/30">
       {/* 
         The AudioPlayer component requires an audio file in the public folder.
-        Make sure to add "ATY_Elijoee.mp3" to your /public folder before running.
+        Make sure to add "aty.mp3" (CHAAMA X ELJOEE - ATY) to your /public folder before running.
       */}
-      <AudioPlayer isPlaying={entered} src="/ATY_Elijoee.mp3" />
+      <AudioPlayer isPlaying={entered} src="/aty.mp3" />
 
       <AnimatePresence>
         {!entered && (
